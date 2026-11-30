@@ -1,0 +1,25 @@
+# gosh configuration example
+# Copy this file to:
+#   - Linux/macOS: ~/.config/gosh/config.yaml
+#   - Windows:     %AppData%\gosh\config.yaml
+# Or simply run `gosh` and add your servers interactively from the TUI!
+
+default_server: production
+
+servers:
+  - name: production
+    host: 203.0.113.10:22
+    user: ubuntu
+    # Filename inside ~/.ssh/ (e.g. id_ed25519) OR full path (~/.ssh/my_key).
+    # Leave empty to authenticate using your local ssh-agent.
+    private_key: id_ed25519
+    # Path on the VPS where your docker-compose.yml lives.
+    project_dir: ~/my-app/deploy
+    # Optional: specify a custom compose file name.
+    # compose_file: docker-compose.prod.yml
+
+  - name: staging
+    host: staging.example.com
+    user: deploy
+    private_key: ~/.ssh/staging_ed25519
+    project_dir: /srv/staging

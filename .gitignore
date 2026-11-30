@@ -1,0 +1,17 @@
+# Local environment & secrets
+.env
+.env.*
+config.yaml
+
+# Binaries & build outputs
+gosh
+gosh.exe
+*.exe
+*.out
+dist/
+
+# IDE & OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
